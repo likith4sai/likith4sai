@@ -1,6 +1,6 @@
 import unittest
 from xml.etree import ElementTree
-from refresh_profile_stats import summarize, svg
+from refresh_profile_stats import summarize, panels
 
 
 def repo(name, language=None, fork=False, archived=False, private=False):
@@ -16,7 +16,7 @@ class StatsTests(unittest.TestCase):
         total, originals, counts = summarize(records)
         self.assertEqual((total, originals), (6, 3))
         self.assertEqual(dict(counts), {"Python": 2})
-        self.assertNotIn("secret", svg(records, "2026-12-27"))
+        self.assertNotIn("secret", "".join(panels(records, "2026-12-27")))
 
     def test_empty_and_duplicate_rejected(self):
         for records in [[], [repo("alpha"), repo("alpha")]]:
@@ -24,10 +24,11 @@ class StatsTests(unittest.TestCase):
                 summarize(records)
 
     def test_svg_is_valid_and_escapes_labels(self):
-        ElementTree.fromstring(svg([repo("a", "A&B"), repo("b")], "2026-12-27"))
+        for card in panels([repo("a", "A&B"), repo("b")], "2026-12-27"):
+            ElementTree.fromstring(card)
 
     def test_more_than_six_languages_grouped(self):
-        result = svg([repo(str(i), "Lang" + str(i)) for i in range(8)], "2026-12-27")
+        _, result = panels([repo(str(i), "Lang" + str(i)) for i in range(8)], "2026-12-27")
         self.assertIn(">Other<", result)
         ElementTree.fromstring(result)
 

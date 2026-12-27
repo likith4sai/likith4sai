@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm a **2026 B.Tech Computer Science graduate from VIT-AP** with hands-on experience in AI/ML applications, data pipelines and full-stack software development. I focus on **Python, NLP, RAG, API development and reliable backend systems**, turning complex inputs into practical, testable software.
+I'm **Likithsai Yedoti**, a **2026 B.Tech Computer Science graduate from VIT-AP** with hands-on experience in AI/ML applications, data pipelines and full-stack software development. I focus on **Python, NLP, RAG, API development and reliable backend systems**, turning complex inputs into practical, testable software.
 
 - **Education:** Vellore Institute of Technology, Amaravati · B.Tech CSE · 2026
 - **Interests:** AI engineering, semantic retrieval, computer vision and backend engineering
@@ -82,9 +82,12 @@ Git · Docker · GitHub Actions
 
 ## GitHub activity
 
-<img src="./assets/profile-stats.svg" width="100%" alt="Public repository statistics and distribution of GitHub-detected primary languages.">
+<p align="center">
+  <img src="./assets/profile-stats.svg" width="390" alt="Current public repository totals and date.">
+  <img src="./assets/profile-languages.svg" width="390" alt="Distribution of GitHub-detected primary languages by repository count.">
+</p>
 
-<sub>Public GitHub repository metadata; language counts are repository counts, not code volume or proficiency. Excludes forks, archived projects and this profile repository from the non-fork and language counts. Refreshed weekly after the workflow is enabled on the default branch.</sub>
+<sub>Public GitHub repository metadata; language counts are repository counts, not code volume or proficiency. Excludes forks, archived projects and this profile repository from the non-fork and language counts. Dated snapshots refresh weekly through GitHub Actions.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likith4sai/likith4sai/output/snake-dark.svg">
