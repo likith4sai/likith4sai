@@ -1,40 +1,83 @@
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Likith Sai Yedoti. I build AI applications and data pipelines."></p>
-
 <p align="center">
-  <a href="https://linkedin.com/in/likithsai-yedoti-670628275/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:likithsaiyedoti@gmail.com"><img src="https://img.shields.io/badge/Email-14213D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/u/likithsai2004/"><img src="https://img.shields.io/badge/LeetCode-B36B00?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <img src="./assets/hero.svg" width="100%" alt="Likithsai Yedoti — AI/ML and Software Engineering. From data and models to reliable applications.">
 </p>
 
-I’m a 2026 Computer Science graduate from VIT-AP. I like taking data from its raw form to something people can use: cleaned, modelled and served through an API.
-
-## Projects
-
 <p align="center">
-  <a href="https://github.com/likith4sai/Human-PPE-Safety-Zone-Alert"><img src="./assets/ppe.svg" width="400" alt="PPE safety zone alert: Detects people and helmets in site video and flags entry into hazard zones."></a>
-  <a href="https://github.com/likith4sai/Landslide-Detection-System"><img src="./assets/land.svg" width="400" alt="Landslide detection: Segments satellite images to find landslide areas, comparing four models."></a>
-  <a href="https://github.com/likith4sai/Data-Pipeline-Development"><img src="./assets/etl.svg" width="400" alt="Heart disease ETL pipeline: Cleans, encodes and scales UCI data into a model-ready dataset."></a>
-  <a href="https://github.com/likith4sai/TaskPing"><img src="./assets/task.svg" width="400" alt="TaskPing: Task and reminder app with scheduling and calendar integration."></a>
-  <a href="https://github.com/likith4sai/automated-multi-platform-publisher"><img src="./assets/pub.svg" width="400" alt="Multi-platform publisher: One message, published to five platforms concurrently."></a>
-  <a href="https://github.com/likith4sai/Heart-Rate-Analyzer"><img src="./assets/heart.svg" width="400" alt="Heart rate analyzer: Reads a BLE sensor and alerts contacts when readings look abnormal."></a>
+  <a href="https://github.com/likith4sai"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Profile-0B1220?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://linkedin.com/in/likithsai-yedoti-670628275/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:likithsaiyedoti@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://leetcode.com/u/likithsai2004/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Practice-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white"></a>
 </p>
 
-## Toolkit
+### Hello, I'm Likithsai 👋
 
-<img src="./assets/toolkit.svg" width="100%" alt="Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, NLP, LLMs, RAG, FastAPI, Node.js, React, MongoDB, MySQL, Docker, GitHub Actions">
+I'm a **2026 B.Tech Computer Science graduate from VIT-AP** with hands-on experience building **AI/ML applications, data pipelines, and full-stack software**. My interests are **Python, NLP, retrieval-augmented generation (RAG), API development, and reliable backend systems**. I enjoy turning complex inputs into practical, testable systems.
 
-## Experience and credentials
+- 🔭 **Building:** AI-powered retrieval systems, computer vision applications and full-stack products
+- 🧠 **Interested in:** AI engineering, semantic search, backend reliability and data engineering
+- 🏫 **Education:** Vellore Institute of Technology, Amaravati · B.Tech CSE · Class of 2026
+- 🤝 **Connect:** [LinkedIn](https://linkedin.com/in/likithsai-yedoti-670628275/) · [Email](mailto:likithsaiyedoti@gmail.com)
 
-**AI Intern, Katyayani Organics** (Dec 2025 to Jan 2026)
-Developed AI-assisted workflows for customer and product queries, and n8n automations for social media marketing.
+---
 
-**Certifications:** Oracle GenAI Professional, Oracle Data Science Professional, MongoDB Associate Database Administrator, MERN Full Stack (Ethnus)
+## Selected work
 
-**Patent application:** IoT-Assisted Automated Cool Drink Vending Machine, Indian application 202441069503 A (July 2024)
+A cross-section of **AI research, computer vision, data engineering and software development**. Project links open the actual source repositories.
 
-## Contributions
+| Project | What it demonstrates | Stack |
+| :--- | :--- | :--- |
+| 🧠 **[CaseMatch — Clinical Case Discovery](https://github.com/likith4sai/casematch)** | Evidence-grounded clinical literature retrieval project. The public repository documents its foundation and acquisition/verification workflow; implementation and deployment status should be checked in the repo. | Python · NLP · RAG architecture · Retrieval |
+| 🦺 **[Human & PPE Safety Zone Alert](https://github.com/likith4sai/Human-PPE-Safety-Zone-Alert)** | Detects people and helmets in construction footage, tracks people, monitors hazardous zones and records safety events. | Python · YOLO · OpenCV · ByteTrack |
+| 🛰️ **[Landslide Detection System](https://github.com/likith4sai/Landslide-Detection-System)** | Compares UNet, UNet++, SegNet and Vi-UNet segmentation models on satellite imagery. | Python · Deep Learning · Semantic Segmentation |
+| 📆 **[TaskPing — Intelligent Task Management](https://github.com/likith4sai/TaskPing)** | Full-stack scheduling and reminder application, with natural-language and calendar workflows described in its repository. | React · TypeScript · Node.js · Express · MongoDB |
+| 🩺 **[Real-Time Heart Rate Analyzer](https://github.com/likith4sai/Heart-Rate-Analyzer)** | Bluetooth-based heart-rate data collection, monitoring UI and configurable alerts. | BLE · Python · React · Node.js · MongoDB |
+| 🔁 **[Heart Disease ETL Pipeline](https://github.com/likith4sai/Data-Pipeline-Development)** | Reusable preprocessing of raw UCI data into model-ready features. | Python · Pandas · NumPy · Scikit-learn |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likith4sai/likith4sai/output/snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/likith4sai/likith4sai/output/snake.svg" alt="Snake animation over my contribution graph">
-</picture>
+<p align="center">
+  <a href="https://github.com/likith4sai?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"></a>
+</p>
+
+## Technical toolkit
+
+<p align="center"><img src="./assets/toolkit.svg" width="100%" alt="Workflow diagram: Languages and data, machine learning and retrieval, APIs and applications, deployment and engineering tools."></p>
+
+**Languages:** Python · JavaScript · TypeScript · SQL
+
+**AI / ML:** Scikit-learn · TensorFlow · NLP · LLMs · RAG · Sentence Transformers
+
+**Application development:** FastAPI · React · Node.js · Express · REST APIs
+
+**Data:** Pandas · NumPy · MongoDB · MySQL
+
+**Engineering:** Git · Docker · GitHub Actions
+
+## Experience
+
+**AI Intern — Katyayani Organics** · December 2025 – January 2026
+
+- Developed AI-assisted workflows for customer interaction and product information assistance.
+- Built n8n automation pipelines supporting social media marketing and customer engagement.
+- Assisted with testing and improving AI-driven customer communication systems.
+
+## Credentials and recognition
+
+- **Oracle:** Generative AI Professional; Data Science Professional
+- **MongoDB:** Associate Database Administrator
+- **Ethnus:** MERN Full Stack
+- **Indian patent application:** *IoT-Assisted Automated Cool Drink Vending Machine*, application **202441069503 A** (July 2024). This is an application, not a claim of granted patent status.
+
+## GitHub contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likith4sai/likith4sai/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/likith4sai/likith4sai/output/snake.svg" width="100%" alt="Animated GitHub contribution graph, generated by GitHub Actions.">
+  </picture>
+</p>
+
+<sub>The contribution animation is generated from GitHub's public contribution graph. If it has not appeared yet, the profile's **Contribution snake** workflow must complete once. Project descriptions reflect public repository documentation; refer to each repository for its latest verified implementation status.</sub>
+
+---
+
+<p align="center"><strong>Interested in AI/ML engineering, data engineering and software development opportunities.</strong></p>
+<p align="center"><a href="mailto:likithsaiyedoti@gmail.com">Let's connect</a> · <a href="https://linkedin.com/in/likithsai-yedoti-670628275/">LinkedIn</a> · <a href="https://github.com/likith4sai?tab=repositories">Code</a></p>
