@@ -1,0 +1,1 @@
+Technology icons adapted from [Devicon](https://github.com/devicons/devicon) (MIT license; see LICENSE.txt). Original logos belong to their respective owners and are used only to identify technologies. A neutral background was added for readability on both GitHub themes.

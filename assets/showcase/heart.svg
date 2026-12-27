@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="238" viewBox="0 0 460 238" role="img" aria-labelledby="title desc">
+<title id="title">Heart Rate Analyzer</title><desc id="desc">BLE heart-rate collection, a monitoring interface and configurable alerts. Sensor → API → monitoring UI — TEAM PROJECT</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101C30"/><stop offset="1" stop-color="#0C1525"/></linearGradient></defs>
+<rect x="1" y="1" width="458" height="236" rx="15" fill="url(#bg)" stroke="#294057" stroke-width="2"/>
+<rect x="18" y="20" width="4" height="22" rx="2" fill="#F6B577"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="30" y="35" fill="#F6B577" font-size="12" font-weight="700" letter-spacing="1">IoT &amp; DATA APPLICATIONS</text>
+<text x="20" y="73" fill="#F1F6FE" font-size="25" font-weight="700">Heart Rate Analyzer</text>
+<text x="20" y="103" fill="#B8C8DA" font-size="14.5">BLE heart-rate collection, a monitoring</text>
+<text x="20" y="124" fill="#B8C8DA" font-size="14.5">interface and configurable alerts.</text>
+<g transform="translate(328 46)"><rect x="4" y="9" width="105" height="70" rx="8" fill="#2B2230" stroke="#F6B577" stroke-width="1.6"/><g stroke="#554351" stroke-width="1"><path d="M15 22h82M15 34h82M15 46h82M15 58h82M15 70h82M27 18v57M42 18v57M57 18v57M72 18v57M87 18v57"/></g><path d="M11 45h17l7-11 9 28 10-43 10 35 7-9h31" fill="none" stroke="#F6B577" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M20 148h420" stroke="#294057"/>
+<circle cx="25" cy="168" r="3.5" fill="#F6B577"/><text x="37" y="173" font-size="13.9" fill="#DCEBFA" font-weight="600">Sensor → API → monitoring UI</text>
+<text x="20" y="194" font-size="12.7" fill="#A2B6CC">Python  ·  BLE  ·  React  ·  Node.js</text>
+<text x="20" y="221" font-size="10.5" fill="#F6B577" font-weight="700" letter-spacing=".35">TEAM PROJECT</text>
+<text x="340" y="221" font-size="12" fill="#B8C8DA">Repository</text><path d="M422 211l7 5-7 5m-14-5h21" fill="none" stroke="#F6B577" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

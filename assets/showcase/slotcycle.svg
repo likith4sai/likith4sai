@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="238" viewBox="0 0 460 238" role="img" aria-labelledby="title desc">
+<title id="title">SlotCycle</title><desc id="desc">Movie-ticket matching, reservations and atomic two-booking swaps. 100-way database race documented — LOCAL SIMULATOR</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101C30"/><stop offset="1" stop-color="#0C1525"/></linearGradient></defs>
+<rect x="1" y="1" width="458" height="236" rx="15" fill="url(#bg)" stroke="#294057" stroke-width="2"/>
+<rect x="18" y="20" width="4" height="22" rx="2" fill="#7DAEFF"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="30" y="35" fill="#7DAEFF" font-size="12" font-weight="700" letter-spacing="1">FULL-STACK SYSTEMS</text>
+<text x="20" y="73" fill="#F1F6FE" font-size="25" font-weight="700">SlotCycle</text>
+<text x="20" y="103" fill="#B8C8DA" font-size="14.5">Movie-ticket matching, reservations</text>
+<text x="20" y="124" fill="#B8C8DA" font-size="14.5">and atomic two-booking swaps.</text>
+<g transform="translate(328 46)"><g fill="#0D243B" stroke="#7DAEFF" stroke-width="1.7"><rect x="5" y="8" width="74" height="43" rx="7"/><rect x="32" y="42" width="74" height="43" rx="7"/></g><path d="M13 22h39m-39 10h27m26 22h32m-32 10h22" stroke="#91A7C8" stroke-width="2" stroke-linecap="round"/><path d="M88 15h14v17m-6-6 6 6 6-6M24 77H10V59m-6 6 6-6 6 6" stroke="#56DFBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<path d="M20 148h420" stroke="#294057"/>
+<circle cx="25" cy="168" r="3.5" fill="#7DAEFF"/><text x="37" y="173" font-size="13.9" fill="#DCEBFA" font-weight="600">100-way database race documented</text>
+<text x="20" y="194" font-size="12.7" fill="#A2B6CC">TypeScript  ·  React  ·  PostgreSQL</text>
+<text x="20" y="221" font-size="10.5" fill="#7DAEFF" font-weight="700" letter-spacing=".35">LOCAL SIMULATOR</text>
+<text x="340" y="221" font-size="12" fill="#B8C8DA">Repository</text><path d="M422 211l7 5-7 5m-14-5h21" fill="none" stroke="#7DAEFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

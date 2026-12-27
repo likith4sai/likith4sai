@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="238" viewBox="0 0 460 238" role="img" aria-labelledby="title desc">
+<title id="title">CaseMatch</title><desc id="desc">Clinical literature retrieval and citation-grounded comparison. Acquisition &amp; verification foundation — RESEARCH IN PROGRESS</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101C30"/><stop offset="1" stop-color="#0C1525"/></linearGradient></defs>
+<rect x="1" y="1" width="458" height="236" rx="15" fill="url(#bg)" stroke="#294057" stroke-width="2"/>
+<rect x="18" y="20" width="4" height="22" rx="2" fill="#56DFBF"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="30" y="35" fill="#56DFBF" font-size="12" font-weight="700" letter-spacing="1">RETRIEVAL &amp; RAG</text>
+<text x="20" y="73" fill="#F1F6FE" font-size="25" font-weight="700">CaseMatch</text>
+<text x="20" y="103" fill="#B8C8DA" font-size="14.5">Clinical literature retrieval and</text>
+<text x="20" y="124" fill="#B8C8DA" font-size="14.5">citation-grounded comparison.</text>
+<g transform="translate(328 46)"><g fill="#0E2A34" stroke="#56DFBF" stroke-width="1.5"><rect x="4" y="7" width="35" height="49" rx="4"/><rect x="12" y="14" width="35" height="49" rx="4"/><rect x="20" y="21" width="35" height="49" rx="4"/></g><path d="M27 33h21m-21 8h17m-17 8h20" stroke="#A8C8D5" stroke-width="1.7"/><path d="M56 46h21l10-10m-10 10 10 10" fill="none" stroke="#56DFBF" stroke-width="2"/><circle cx="87" cy="36" r="7" fill="#11273B" stroke="#7DAEFF"/><circle cx="87" cy="56" r="7" fill="#11273B" stroke="#7DAEFF"/><circle cx="101" cy="46" r="7" fill="#11273B" stroke="#7DAEFF"/><path d="M87 36l14 10-14 10" fill="none" stroke="#7DAEFF" stroke-width="1.5"/></g>
+<path d="M20 148h420" stroke="#294057"/>
+<circle cx="25" cy="168" r="3.5" fill="#56DFBF"/><text x="37" y="173" font-size="13.9" fill="#DCEBFA" font-weight="600">Acquisition &amp; verification foundation</text>
+<text x="20" y="194" font-size="12.7" fill="#A2B6CC">Python  ·  NLP  ·  Semantic Search</text>
+<text x="20" y="221" font-size="10.5" fill="#56DFBF" font-weight="700" letter-spacing=".35">RESEARCH IN PROGRESS</text>
+<text x="340" y="221" font-size="12" fill="#B8C8DA">Repository</text><path d="M422 211l7 5-7 5m-14-5h21" fill="none" stroke="#56DFBF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

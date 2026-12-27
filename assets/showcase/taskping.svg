@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="238" viewBox="0 0 460 238" role="img" aria-labelledby="title desc">
+<title id="title">TaskPing</title><desc id="desc">Natural-language reminders, recurring tasks and calendar integration. Natural-language &amp; voice input — APP PROJECT</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101C30"/><stop offset="1" stop-color="#0C1525"/></linearGradient></defs>
+<rect x="1" y="1" width="458" height="236" rx="15" fill="url(#bg)" stroke="#294057" stroke-width="2"/>
+<rect x="18" y="20" width="4" height="22" rx="2" fill="#7DAEFF"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="30" y="35" fill="#7DAEFF" font-size="12" font-weight="700" letter-spacing="1">APPLICATION ENGINEERING</text>
+<text x="20" y="73" fill="#F1F6FE" font-size="25" font-weight="700">TaskPing</text>
+<text x="20" y="103" fill="#B8C8DA" font-size="14.5">Natural-language reminders, recurring</text>
+<text x="20" y="124" fill="#B8C8DA" font-size="14.5">tasks and calendar integration.</text>
+<g transform="translate(328 46)"><rect x="6" y="11" width="100" height="73" rx="9" fill="#0D243B" stroke="#7DAEFF" stroke-width="1.7"/><path d="M6 32h100M29 6v13M83 6v13" stroke="#7DAEFF" stroke-width="2.4" stroke-linecap="round"/><g fill="none" stroke="#345D77"><rect x="17" y="43" width="18" height="14" rx="3"/><rect x="46" y="43" width="18" height="14" rx="3"/><rect x="75" y="43" width="18" height="14" rx="3"/><rect x="17" y="65" width="18" height="11" rx="3"/><rect x="46" y="65" width="18" height="11" rx="3"/></g><rect x="75" y="62" width="22" height="17" rx="4" fill="#56DFBF"/><path d="M80 70l4 4 8-8" stroke="#082623" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<path d="M20 148h420" stroke="#294057"/>
+<circle cx="25" cy="168" r="3.5" fill="#7DAEFF"/><text x="37" y="173" font-size="13.9" fill="#DCEBFA" font-weight="600">Natural-language &amp; voice input</text>
+<text x="20" y="194" font-size="12.7" fill="#A2B6CC">React  ·  Node.js  ·  Express  ·  MongoDB</text>
+<text x="20" y="221" font-size="10.5" fill="#7DAEFF" font-weight="700" letter-spacing=".35">APP PROJECT</text>
+<text x="340" y="221" font-size="12" fill="#B8C8DA">Repository</text><path d="M422 211l7 5-7 5m-14-5h21" fill="none" stroke="#7DAEFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
