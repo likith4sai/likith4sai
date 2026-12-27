@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Likithsai Yedoti — AI/ML and software engineering. Building intelligent, reliable software."></p>
+<p align="center"><img src="./assets/profile-hero.svg" width="100%" alt="Likithsai Yedoti — AI/ML and software engineering. Building intelligent, reliable software."></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/likithsai-yedoti-670628275/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
@@ -83,7 +83,7 @@ Git · Docker · GitHub Actions
 ## GitHub activity
 
 <p align="center">
-  <img src="./assets/profile-stats.svg" width="390" alt="Current public repository totals and date.">
+  <img src="./assets/profile-summary.svg" width="390" alt="Current public repository totals and date.">
   <img src="./assets/profile-languages.svg" width="390" alt="Distribution of GitHub-detected primary languages by repository count.">
 </p>
 

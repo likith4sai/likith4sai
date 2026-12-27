@@ -98,7 +98,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot-json", type=Path, help="Offline input for reproducible previews/tests")
     parser.add_argument("--date", default=datetime.datetime.now(datetime.timezone.utc).date().isoformat())
-    parser.add_argument("--output", type=Path, default=Path("assets/profile-stats.svg"))
+    parser.add_argument("--output", type=Path, default=Path("assets/profile-summary.svg"))
     parser.add_argument("--languages-output", type=Path, default=Path("assets/profile-languages.svg"))
     args = parser.parse_args()
     date = datetime.date.fromisoformat(args.date).isoformat()
